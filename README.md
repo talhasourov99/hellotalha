@@ -49,3 +49,10 @@ Edit the files in `data/` for profile, projects, achievements and journey inform
 
 ## V11 visual direction
 The portfolio uses a burgundy, warm ivory and champagne palette with contrasting deep-burgundy research/contact sections. The portrait is presented in a clean rectangular frame, typography is enlarged, and the existing motion, project filtering, certificate links and CV download are retained.
+
+
+## Portfolio update (November 2026)
+- Added the confirmed EF Hult Prize at IUBAT Organizing Committee appointment: Manager – Event Management Team, 2026–27 Cohort.
+- Kept Huawei Campus Ambassador clearly marked as an application.
+
+- Updated HUAWEI Campus Ambassador from application status to selected official Campus Ambassador; added the official Bangladesh ambassador profile link.
