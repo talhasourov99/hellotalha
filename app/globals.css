@@ -189,3 +189,86 @@ body { font-size: 16px; }
   .filter-chip { font-size: 12px; padding: 11px 14px; }
   .recognition-line p, .detail-row p, .detail-row span, .skill-strip p { font-size: 13px; }
 }
+
+
+/* V19 — edge-to-edge canvas, updated affiliations and a clearer footer */
+.topbar,
+.hero-shell,
+.section-pad {
+  width: 100%;
+  max-width: none;
+  margin-left: 0;
+  margin-right: 0;
+}
+.hero-kicker {
+  justify-content: flex-end;
+}
+.application-card {
+  grid-template-columns: 86px minmax(0, 1fr) auto;
+}
+.application-mark {
+  width: 78px;
+  height: 66px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  color: inherit;
+}
+.application-logo {
+  display: block;
+  width: 76px;
+  height: 62px;
+  object-fit: contain;
+}
+.huawei-logo {
+  width: 76px;
+  height: 64px;
+}
+.hult-logo {
+  width: 76px;
+  height: 58px;
+}
+.ambassador-profile-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  color: var(--lime);
+  text-decoration: none;
+  font: 9px var(--mono);
+  letter-spacing: .06em;
+}
+.ambassador-profile-link:hover {
+  color: #fff;
+}
+footer {
+  justify-content: center;
+  padding: 34px 0;
+}
+.footer-credit {
+  color: #e8edf2;
+  font: 500 14px var(--mono);
+  letter-spacing: .16em;
+  text-align: center;
+}
+@media (max-width: 760px) {
+  .application-card {
+    grid-template-columns: 72px minmax(0, 1fr);
+    gap: 12px;
+  }
+  .application-mark {
+    width: 68px;
+    height: 58px;
+  }
+  .application-logo,
+  .huawei-logo,
+  .hult-logo {
+    width: 66px;
+    height: 56px;
+  }
+  .footer-credit {
+    font-size: 10px;
+    letter-spacing: .11em;
+  }
+}
